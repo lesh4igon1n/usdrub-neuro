@@ -172,7 +172,7 @@ def fig_freezing(nf):
     h = [Line2D([], [], color=c, lw=2) for c in COLORS] + [
         Line2D([], [], color="k", lw=1.6), Line2D([], [], color="k", lw=1.2, ls="--", marker="o", ms=2.5)]
     fig.legend(h, [f"опорный день {d}" for d in days] + ["Keras", "Нейросимулятор 5"],
-               loc="lower center", ncol=3, fontsize=8.5, frameon=False)
+               loc="lower center", ncol=3, fontsize=10, frameon=False)
     fig.tight_layout(rect=(0, 0.09, 1, 1))
     fig.savefig(FIG / "fig3_freezing.png", dpi=300)
     plt.close(fig)
