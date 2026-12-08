@@ -148,11 +148,11 @@ content = [
     heading_title("НЕЙРОСЕТЕВОЕ МОДЕЛИРОВАНИЕ КУРСА РУБЛЯ К ДОЛЛАРУ США:"),
     heading_title("ФУНДАМЕНТАЛЬНЫЕ И КОСМИЧЕСКИЕ ФАКТОРЫ"),
     empty(),
-    author("Игонин Алексей [[Отчество]]"),
+    author("Игонин Алексей Евгеньевич"),
     affil("Национальный исследовательский университет"),
     affil("«Высшая школа экономики» в Перми,"),
     affil("614070, Россия, г. Пермь, ул. Студенческая, 38"),
-    email("lesha1gonin@gmail.com"),
+    email("aeigonin@edu.hse.ru"),
     abstract(
         "В статье описана нейросетевая модель прогнозирования официального курса доллара США к рублю "
         "на неделю вперед по десяти факторам: цене нефти, ключевой ставке Банка России, индексу МосБиржи, "
@@ -308,7 +308,7 @@ content += [
     empty(),
     heading_title("NEURAL NETWORK MODELING OF THE RUBLE TO US DOLLAR EXCHANGE RATE: "
                   "FUNDAMENTAL AND SPACE FACTORS"),
-    author("Aleksei [[M.]] Igonin"),
+    author("Aleksei Igonin"),
     affil("HSE University,"),
     affil("Str. Studencheskaya, 38, Perm, Russia, 614070"),
     email("lesha1gonin@gmail.com"),
