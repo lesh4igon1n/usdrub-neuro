@@ -1,0 +1,63 @@
+WARNING:tensorflow:5 out of the last 5 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x11fb168e0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 6 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x11fb17b00> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+                          Архитектура       Выход сети  MAE тест, руб.  MAPE тест, %
+0                      10-1-1 sigmoid             курс          0.5059        0.6888
+1                      10-1-1 sigmoid  изменение курса          0.4646        0.6345
+2                     10-10-1 sigmoid             курс          0.4848        0.6593
+3                     10-10-1 sigmoid  изменение курса          0.4662        0.6361
+4                   10-10-5-1 sigmoid             курс          0.4861        0.6646
+5                   10-10-5-1 sigmoid  изменение курса          0.4646        0.6343
+6  наивный прогноз «завтра = сегодня»                —          0.4625        0.6315
+{'Архитектура': '10-1-1 sigmoid', 'MAPE обуч., %': np.float64(6.519), 'MAPE вал., %': np.float64(6.652), 'MAPE тест, %': np.float64(6.443), 'MAPE тест std': np.float64(0.025), 'MAE тест, руб.': np.float64(4.739), 'RMSE тест, руб.': np.float64(5.872), 'MAPE «будущее», %': 10.649, 'Эпох': np.float64(176.0)}
+{'Архитектура': '10-5-1 sigmoid', 'MAPE обуч., %': np.float64(3.55), 'MAPE вал., %': np.float64(3.675), 'MAPE тест, %': np.float64(3.365), 'MAPE тест std': np.float64(0.318), 'MAE тест, руб.': np.float64(2.465), 'RMSE тест, руб.': np.float64(3.255), 'MAPE «будущее», %': 13.328, 'Эпох': np.float64(1000.0)}
+{'Архитектура': '10-10-1 sigmoid', 'MAPE обуч., %': np.float64(2.895), 'MAPE вал., %': np.float64(3.128), 'MAPE тест, %': np.float64(2.819), 'MAPE тест std': np.float64(0.346), 'MAE тест, руб.': np.float64(2.064), 'RMSE тест, руб.': np.float64(2.737), 'MAPE «будущее», %': 11.215, 'Эпох': np.float64(1000.0)}
+{'Архитектура': '10-10-1 tanh', 'MAPE обуч., %': np.float64(2.897), 'MAPE вал., %': np.float64(3.078), 'MAPE тест, %': np.float64(2.735), 'MAPE тест std': np.float64(0.304), 'MAE тест, руб.': np.float64(2.02), 'RMSE тест, руб.': np.float64(2.712), 'MAPE «будущее», %': 12.252, 'Эпох': np.float64(874.4)}
+{'Архитектура': '10-10-1 relu', 'MAPE обуч., %': np.float64(2.836), 'MAPE вал., %': np.float64(2.991), 'MAPE тест, %': np.float64(2.702), 'MAPE тест std': np.float64(0.158), 'MAE тест, руб.': np.float64(1.983), 'RMSE тест, руб.': np.float64(2.678), 'MAPE «будущее», %': 12.415, 'Эпох': np.float64(961.6)}
+{'Архитектура': '10-10-5-1 sigmoid', 'MAPE обуч., %': np.float64(2.539), 'MAPE вал., %': np.float64(2.738), 'MAPE тест, %': np.float64(2.511), 'MAPE тест std': np.float64(0.168), 'MAE тест, руб.': np.float64(1.846), 'RMSE тест, руб.': np.float64(2.461), 'MAPE «будущее», %': 15.221, 'Эпох': np.float64(1000.0)}
+{'Архитектура': '10-20-10-1 sigmoid', 'MAPE обуч., %': np.float64(2.605), 'MAPE вал., %': np.float64(2.846), 'MAPE тест, %': np.float64(2.547), 'MAPE тест std': np.float64(0.373), 'MAE тест, руб.': np.float64(1.877), 'RMSE тест, руб.': np.float64(2.549), 'MAPE «будущее», %': 12.943, 'Эпох': np.float64(884.6)}
+          Архитектура  MAPE обуч., %  MAPE вал., %  MAPE тест, %  MAPE тест std  MAE тест, руб.  RMSE тест, руб.  MAPE «будущее», %    Эпох
+0      10-1-1 sigmoid          6.519         6.652         6.443          0.025           4.739            5.872             10.649   176.0
+1      10-5-1 sigmoid          3.550         3.675         3.365          0.318           2.465            3.255             13.328  1000.0
+2     10-10-1 sigmoid          2.895         3.128         2.819          0.346           2.064            2.737             11.215  1000.0
+3        10-10-1 tanh          2.897         3.078         2.735          0.304           2.020            2.712             12.252   874.4
+4        10-10-1 relu          2.836         2.991         2.702          0.158           1.983            2.678             12.415   961.6
+5   10-10-5-1 sigmoid          2.539         2.738         2.511          0.168           1.846            2.461             15.221  1000.0
+6  10-20-10-1 sigmoid          2.605         2.846         2.547          0.373           1.877            2.549             12.943   884.6
+Лучшая: 10-10-5-1 sigmoid {'MAE': 1.6769630954089747, 'RMSE': 2.2415008367086133, 'MAPE': 2.2772221494724105, 'MaxAE': 8.504681071948994}
+Базовые: {'Линейная регрессия': {'тест': {'MAE': 4.725795494287933, 'RMSE': 5.899329970019127, 'MAPE': 6.410550986604585, 'MaxAE': 19.76744090827735}, 'будущее': {'MAE': 9.31588344971979, 'RMSE': 10.691754555992372, 'MAPE': 11.562804274393343, 'MaxAE': 27.138849095250038}}, 'Среднее по обучающему множеству': {'тест': {'MAE': 9.633306312596835, 'RMSE': 11.868368154145433, 'MAPE': 13.241846983928992, 'MaxAE': 35.66806967131474}}}
+Будущее: {'MAE': 12.236088623566406, 'RMSE': 13.184425398166212, 'MAPE': 15.220890049197697, 'MaxAE': 23.654328614568712}
+X5     35.11
+X6     15.32
+X2     15.09
+X3     14.65
+X4      9.57
+X1      9.41
+X9      0.76
+X10     0.10
+X7      0.00
+X8      0.00
+{'Исключён': '— (все 10 входов)', 'MAPE тест, %': np.float64(2.57357870045934), 'std тест': np.float64(0.17166553713875304), 'MAPE «будущее», %': np.float64(14.550538972099025), 'std будущее': np.float64(3.8746157625713824)}
+{'Исключён': 'X1', 'MAPE тест, %': np.float64(2.9196191815716297), 'std тест': np.float64(0.18877327193938598), 'MAPE «будущее», %': np.float64(17.449329182200785), 'std будущее': np.float64(3.995122053330639)}
+{'Исключён': 'X2', 'MAPE тест, %': np.float64(3.5319693610057947), 'std тест': np.float64(0.14143917945469472), 'MAPE «будущее», %': np.float64(9.342236056465952), 'std будущее': np.float64(1.0765644662749934)}
+{'Исключён': 'X3', 'MAPE тест, %': np.float64(2.8306841604284503), 'std тест': np.float64(0.08547509855859979), 'MAPE «будущее», %': np.float64(15.026823611972702), 'std будущее': np.float64(1.2739162164310427)}
+{'Исключён': 'X4', 'MAPE тест, %': np.float64(2.898077028410714), 'std тест': np.float64(0.15771105653674047), 'MAPE «будущее», %': np.float64(13.402350567063387), 'std будущее': np.float64(1.6543636762916742)}
+{'Исключён': 'X5', 'MAPE тест, %': np.float64(3.0632974738090706), 'std тест': np.float64(0.32694239281253773), 'MAPE «будущее», %': np.float64(13.629912786391513), 'std будущее': np.float64(1.2103184548225383)}
+{'Исключён': 'X6', 'MAPE тест, %': np.float64(2.5941367265263042), 'std тест': np.float64(0.048096962853044406), 'MAPE «будущее», %': np.float64(17.57461402953977), 'std будущее': np.float64(2.4840025444185563)}
+{'Исключён': 'X7', 'MAPE тест, %': np.float64(2.486082951645781), 'std тест': np.float64(0.24247263081728765), 'MAPE «будущее», %': np.float64(14.6985221420805), 'std будущее': np.float64(3.9682746891627754)}
+{'Исключён': 'X8', 'MAPE тест, %': np.float64(2.454335604403067), 'std тест': np.float64(0.17514072406592968), 'MAPE «будущее», %': np.float64(14.783214468932014), 'std будущее': np.float64(3.8909899388135085)}
+{'Исключён': 'X9', 'MAPE тест, %': np.float64(2.590506043691048), 'std тест': np.float64(0.21051301964125116), 'MAPE «будущее», %': np.float64(13.868935277260478), 'std будущее': np.float64(4.4176123896603965)}
+{'Исключён': 'X10', 'MAPE тест, %': np.float64(2.5273714908452174), 'std тест': np.float64(0.240692877214901), 'MAPE «будущее», %': np.float64(14.156882524407456), 'std будущее': np.float64(4.615010764107454)}
+{'Исключён': 'X9+X10', 'MAPE тест, %': np.float64(2.477578265849211), 'std тест': np.float64(0.13791004273601778), 'MAPE «будущее», %': np.float64(14.109848372503327), 'std будущее': np.float64(4.568620978517287)}
+             Исключён  MAPE тест, %  std тест  MAPE «будущее», %  std будущее
+0   — (все 10 входов)         2.574     0.172             14.551        3.875
+1                  X1         2.920     0.189             17.449        3.995
+2                  X2         3.532     0.141              9.342        1.077
+3                  X3         2.831     0.085             15.027        1.274
+4                  X4         2.898     0.158             13.402        1.654
+5                  X5         3.063     0.327             13.630        1.210
+6                  X6         2.594     0.048             17.575        2.484
+7                  X7         2.486     0.242             14.699        3.968
+8                  X8         2.454     0.175             14.783        3.891
+9                  X9         2.591     0.211             13.869        4.418
+10                X10         2.527     0.241             14.157        4.615
+11             X9+X10         2.478     0.138             14.110        4.569
