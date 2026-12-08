@@ -3,7 +3,7 @@
 Берёт оформление из Шаблона-образца (приложение к информационному письму),
 заменяет содержимое текстом статьи и рисунками.
 Запуск: python article/build_article.py [путь_к_информационному_письму.docx]
-Результат: article/Igonin_USDRUB_article.docx
+Результат: article/Игонин_А_Е_статья_USDRUB.docx
 """
 import re
 import shutil
@@ -18,7 +18,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / (
     "Downloads/Ясницкий /1_е_Информационное_письмо_ИСКУССТВЕННЫЙ_ИНТЕЛЛЕКТ_В_РЕШЕНИИ_АКТУАЛЬНЫХ.docx")
-OUT = ROOT / "article" / "Igonin_USDRUB_article.docx"
+OUT = ROOT / "article" / "Игонин_А_Е_статья_USDRUB.docx"
 
 # ------------------------------------------------------------------ разметка
 # Текст абзаца — строка; **жирный**, __курсив__, [[выделить жёлтым]] (то, что нужно вписать).

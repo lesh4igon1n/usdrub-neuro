@@ -1,4 +1,4 @@
-"""Сводный Excel-файл с данными и результатами: excel/Itogi_USDRUB.xlsx
+"""Сводный Excel-файл с данными и результатами: excel/Игонин_А_Е_Excel_USDRUB.xlsx
 
 Запуск (после train_keras.py): python src/export_excel.py
 """
@@ -14,7 +14,7 @@ from build_dataset import NAMES
 
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / "results"
-OUT = ROOT / "excel" / "Itogi_USDRUB.xlsx"
+OUT = ROOT / "excel" / "Игонин_А_Е_Excel_USDRUB.xlsx"
 R = json.load(open(RES / "keras_results.json"))
 
 

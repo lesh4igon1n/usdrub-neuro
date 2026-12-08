@@ -45,11 +45,11 @@ article/build_article.py  сборка статьи по шаблону конф
 data/raw/               исходные ряды
 data/processed/         dataset.csv (основной), dataset_lag.csv (вспомогательный), журнал очистки
 excel/nsim_input/       файлы, которые загружались в Нейросимулятор 5 (со строкой заголовков X1…D1)
-excel/                  сводный Itogi_USDRUB.xlsx
+excel/                  сводный Игонин_А_Е_Excel_USDRUB.xlsx
 nsim_results/           выгрузки «Проверки» и скриншоты Нейросимулятора 5
 figures/                графики разведочного анализа и результатов
 results/                таблицы метрик, keras_results.json, обученная модель
-article/                статья (.docx) и рисунки к ней
+article/                статья Игонин_А_Е_статья_USDRUB.docx и рисунки к ней
 ```
 
 ## Запуск
