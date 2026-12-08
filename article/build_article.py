@@ -16,8 +16,8 @@ from xml.sax.saxutils import escape
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-TEMPLATE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / (
-    "Downloads/Ясницкий /1_е_Информационное_письмо_ИСКУССТВЕННЫЙ_ИНТЕЛЛЕКТ_В_РЕШЕНИИ_АКТУАЛЬНЫХ.docx")
+TEMPLATE = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / (
+    "_материалы/задание_Ясницкий/1_е_Информационное_письмо_ИСКУССТВЕННЫЙ_ИНТЕЛЛЕКТ_В_РЕШЕНИИ_АКТУАЛЬНЫХ.docx")
 OUT = ROOT / "article" / "Игонин_А_Е_статья_USDRUB.docx"
 
 # ------------------------------------------------------------------ разметка
